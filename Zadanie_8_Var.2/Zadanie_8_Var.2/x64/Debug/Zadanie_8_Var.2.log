@@ -1,0 +1,4 @@
+﻿  Zadanie_8_Var.2.cpp
+C:\Users\User\source\repos\Zadanie_8_Var.2\Zadanie_8_Var.2\Zadanie_8_Var.2.cpp(409,20): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\User\source\repos\Zadanie_8_Var.2\Zadanie_8_Var.2\Zadanie_8_Var.2.cpp(639,20): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+  Zadanie_8_Var.2.vcxproj -> C:\Users\User\source\repos\Zadanie_8_Var.2\x64\Debug\Zadanie_8_Var.2.exe
